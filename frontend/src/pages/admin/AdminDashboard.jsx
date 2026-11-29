@@ -30,7 +30,7 @@ const AdminDashboard = () => {
         <button className='bg-blue-600 text-white w-full border p-3 rounded-lg' onClick={()=> navigate("/admin/add-faq")}>Add FAQs</button>
         <br/><br/>
 
-        <button className='bg-blue-600 text-white w-full border p-3 rounded-lg' onClick={()=> navigate("/admin/about")}>Add AboutUs</button>
+        <button className='bg-blue-600 text-white w-full border p-3 rounded-lg' onClick={()=> navigate("/admin/add-about")}>Add AboutUs</button>
         <br/><br/>
 
         <button className='bg-blue-600 text-white w-full border p-3 rounded-lg' onClick={()=> navigate("/admin/add-contact")}>Add Contact</button>
