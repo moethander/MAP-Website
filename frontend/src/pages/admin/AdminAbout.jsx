@@ -28,7 +28,7 @@ const AdminAbout = () => {
   useEffect(() => {
 
     API
-      .get("/api/about")
+      .get("/api/add-about")
       .then((res) => {
         if (res.data) {
           setFormData({
